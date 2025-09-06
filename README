@@ -1,0 +1,32 @@
+URL Shortener
+
+This is a simple URL Shortener web app built using React and Material-UI.
+
+
+
+Features
+- Shorten multiple URLs at once
+- Set validity in minutes (optional)
+- Use custom shortcode (optional)
+- View shortened URLs with creation and expiry times
+- View click statistics including time, source, and location
+
+
+
+
+ How to Use
+1. Open `index.html` in a browser.
+2. Use the navigation buttons to switch between "Shortener" and "Statistics".
+3. In the Shortener page:
+   - Enter URLs
+   - Set optional validity and custom shortcode
+   - Click "Shorten URLs"
+4. View the shortened URLs and their details below.
+5. In the Statistics page, view click information for each shortened URL.
+
+
+
+
+Notes
+- The app uses mock data for demonstration.
+- Short URLs are shown as `http://localhost:3000/<shortcode>`.
